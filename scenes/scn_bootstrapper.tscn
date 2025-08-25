@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bajx30qge7yff"]
+
+[ext_resource type="Script" uid="uid://bt0vdjo1wal37" path="res://src/Project/Bootstrapper.cs" id="1_hjjlx"]
+
+[node name="Node2D Bootstrapper" type="Node2D"]
+script = ExtResource("1_hjjlx")

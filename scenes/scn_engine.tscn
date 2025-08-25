@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3 uid="uid://boq8xbr7a38it"]
+
+[ext_resource type="Script" uid="uid://cxbke3qptpgty" path="res://src/Project/Engine.cs" id="1_70uwm"]
+[ext_resource type="PackedScene" uid="uid://du7jlu18l3wa0" path="res://scenes/scn_player.tscn" id="2_m08ll"]
+[ext_resource type="PackedScene" uid="uid://d2en0qf8rux3j" path="res://scenes/scn_enemy.tscn" id="3_woe78"]
+
+[node name="Node2D Engine" type="Node2D"]
+script = ExtResource("1_70uwm")
+_playerPrefab = ExtResource("2_m08ll")
+_enemyPrefab = ExtResource("3_woe78")

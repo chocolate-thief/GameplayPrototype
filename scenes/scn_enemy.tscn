@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2en0qf8rux3j"]
+
+[ext_resource type="Script" uid="uid://di4suit3laqbu" path="res://src/Project/Enemy.cs" id="1_6wc4a"]
+[ext_resource type="Texture2D" uid="uid://bpimqj7p3dkr3" path="res://icon.svg" id="1_kkajk"]
+
+[node name="Node2D Enemy" type="Node2D"]
+script = ExtResource("1_6wc4a")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+self_modulate = Color(1, 0, 0, 1)
+texture = ExtResource("1_kkajk")
